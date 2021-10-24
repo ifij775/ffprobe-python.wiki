@@ -8,7 +8,7 @@ I modified and expanded on the original ffprobe-python to make the library more 
 
 The **frame_type** program displays the frame type of each frame in the video.
 
-`
+```python
 python bin/frame_type.py tests/data/SampleVideo_1280x720_1mb.mp4
 IPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
-`
+````
