@@ -6,7 +6,7 @@ I modified and expanded on the original ffprobe-python to make the library more 
 
 ## Sample Programs
 
-The **frame_type** program displays the frame type of each frame in the video.
+The **frame_type** program displays the frame type of each frame in a video.
 
 ```
 > python bin/frame_type.py tests/data/SampleVideo_1280x720_1mb.mp4
