@@ -12,3 +12,5 @@ The **frame_type** program displays the frame type of each frame in a video.
 > python bin/frame_type.py tests/data/SampleVideo_1280x720_1mb.mp4
 IPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
 ````
+
+The **check_open_gop** program prints whether a video is encoded with open or closed gop.
